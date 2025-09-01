@@ -1,0 +1,64 @@
+/* Estilo geral do corpo da página */
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #bb86fc;
+}
+
+/* ESTILO NOVO PARA O CONTADOR */
+#generation-counter {
+    color: #e0e0e0;
+    font-weight: normal; /* Deixa a fonte menos "pesada" que um título normal */
+    font-size: 1.2rem;
+    margin-top: -10px; /* Reduz um pouco o espaço com o título de cima */
+    margin-bottom: 20px;
+}
+
+/* O container do nosso tabuleiro (grid) */
+#grid-container {
+    display: grid;
+    border: 1px solid #bb86fc;
+}
+
+/* Estilo de cada célula do tabuleiro */
+.cell {
+    width: 15px;
+    height: 15px;
+    background-color: #333;
+    border: 1px solid #444;
+}
+
+/* Estilo de uma célula que está VIVA */
+.cell.alive {
+    background-color: #03dac6;
+}
+
+/* Estilo da área de controles */
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0 10px;
+    cursor: pointer;
+    background-color: #bb86fc;
+    color: #121212;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #9f6de0;
+}
